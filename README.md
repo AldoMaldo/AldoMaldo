@@ -1,4 +1,11 @@
 ## Hi there 👋
+I am `21` years old
+```bash
+ help if (tsd:sdf )for while  
+ end
+```
+
+
 
 <!--
 **AldoMaldo/AldoMaldo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
